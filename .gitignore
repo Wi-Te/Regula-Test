@@ -1,0 +1,10 @@
+__history/
+__recovery/
+Release/
+Debug/
+*.dsk
+*.~dsk
+*.dproj       
+*.dproj.local
+*.identcache
+*.vlb 
